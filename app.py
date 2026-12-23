@@ -12,7 +12,7 @@ def home():
     return f"""
 <html>
 <head>
-    <title>Student Task Tracker</title>
+    <title>Student Task Tracker version-2</title>
 </head>   
     <body style='font-family:Arial; margin:40px'>  
     <h1>Student Task Tracker</h1>    
